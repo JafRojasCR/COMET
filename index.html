@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1e40af" />
+    <meta
+      name="description"
+      content="COMET - App para reportar problemas cívicos y recibir noticias locales"
+    />
+  <!-- iOS PWA meta -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="COMET" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <!-- Prefer maskable for Android adaptive icons -->
+  <link rel="icon" sizes="192x192" href="/maskable-192.png" />
+  <link rel="icon" sizes="512x512" href="/maskable-512.png" />
+    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    
+    <!-- Google Maps API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDluFc7caulw2jHJKsPM_mGnLa8oLuFgio&libraries=places,geometry,drawing"></script>
+    
+    <title>COMET</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Botpress Chatbot Integration -->
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+    <script
+      src="https://files.bpcontent.cloud/2025/10/16/16/20251016161342-MMIX3Y8Z.js"
+      defer
+    ></script>
+  </body>
+</html>
