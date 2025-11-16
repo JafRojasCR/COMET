@@ -69,10 +69,19 @@ export default function Register() {
         setError('Error al crear la cuenta');
       }
     } catch (err) {
-      const msg = (err as Error)?.message || '';
-      if (msg.includes('cédula') || msg.toLowerCase().includes('cedula')) setDupError('Esta cédula ya está registrada.');
-      else if (msg.toLowerCase().includes('email')) setDupError('Este email ya está registrado.');
-      else setError('Error al registrarse');
+      const msg = ((err as Error)?.message || '').trim();
+      if (!msg) {
+        setError('Error al registrarse');
+        return;
+      }
+
+      if (msg === 'Esta cédula ya está registrada.') {
+        setDupError(msg);
+      } else if (msg === 'Este email ya está registrado.') {
+        setDupError(msg);
+      } else {
+        setError(msg);
+      }
     } finally {
       setLoading(false);
     }
